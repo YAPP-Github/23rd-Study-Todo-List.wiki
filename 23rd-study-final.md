@@ -2,7 +2,7 @@
 
 > 극락 스터디 최종장 
 
-### 목차
+## Part-1 목차
 
 - thread
 - 병령 vc 동시
@@ -40,3 +40,8 @@
 
 ### 미래는 VT
 - Coroutine이란?
+
+## Part-2 목차
+
+- Pair Codeing
+- 잡담
