@@ -43,5 +43,5 @@
 
 ## Part-2 목차
 
-- Pair Codeing
+- Pair Coding
 - 잡담
